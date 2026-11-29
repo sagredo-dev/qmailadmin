@@ -9,9 +9,10 @@ This `QmailAdmin` distribution puts together Inter7's last `qmailadmin-1.2.16` w
 * a fix to the catchall account
 * another fix to autorespond.c to correct the way `.qmail` files are modified
 * [`qmail-autoresponder`](https://untroubled.org/qmail-autoresponder/) support (thanks Nathanaël Semhoun). Just configure with `--enable-qmail-autoresponder` (default disabled).
+* The session management has been revised following the OWASP Session Management Cheat Sheet (thanks [yitzhaq](https://github.com/yitzhaq)).
+* Several bug and security fixes have been added by [yitzhaq](https://github.com/yitzhaq).
+* This version also includes fixes for several malfunctions in version 1.2.16, and, most importantly, it makes the code compatible with the latest C compilers.
 
-
-The patches applied can be found in the contrib directory.
 
 ## Support
 To ask for support and find more informations have a look at the following page: https://notes.sagredo.eu/en/qmail-notes-185/qmailadmin-23.html
