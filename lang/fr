@@ -235,13 +235,13 @@
 267 Seulement les mod&eacute;rateurs peuvent poster, tous les messages passent par les mod&eacute;rateurs pour approbation.
 268 Liste des options
 269 En-t&ecirc;tes sujet des mails sortants pr&eacute;fix&eacute;s avec <B>[%s]</B>.
-270 Inclure un pied de page à la fin de chaque message.
+270 Inclure un pied de page &agrave; la fin de chaque message.
 271 Installer une version r&eacute;sum&eacute; de la liste.
 272 Nommé %s-digest.
 273 Demandes de services envoy&eacute;s à %s-request.
 274 En plus de %s-subscribe, %s-unsubscribe, etc. les utilisateurs peuvent envoyer des commandes &agrave; %s-request.
-275 Administration à distance
-276 Permettre l'administration à distance par des mod&eacute;rateurs. 
+275 Administration &agrave; distance
+276 Permettre l'administration &agrave; distance par des mod&eacute;rateurs. 
 277 Faire une liste priv&eacute;e.
 278 Seulement les admins peuvent abonner, d&eacute;sabonner, acc&eacute;der &agrave; l'index, etc...
 279 Les admins &agrave; distance peuvent :
@@ -250,13 +250,13 @@
 282 par exemple, le pied de page, les fichiers d'aide, etc...
 283 Demandes d'abonnement
 284 Demandes d'inscription &agrave; la liste :
-285 Exige la confirmation par une réponse à un message envoy&eacute; &agrave; l'adresse d'abonnement.
+285 Exige la confirmation par une r&eacute;ponse &agrave; un message envoy&eacute; &agrave; l'adresse d'abonnement.
 286 Exige l'approbation d'un mod&eacute;rateur.
 287 Demandes de d&eacute;sabonnement &agrave; la liste :
 288 Avertissement: si vous n'avez pas besoin de la confirmation de l'exp&eacute;diteur, il sera possible que des personnes usurpent l'email pour abonner ou d&eacute;sabonner quelqu'un de cette liste sans leur autorisation.
 289 Archives des Messages
 290 Messages de liste d'archives.
-291 Indexation des archives pour l'accès web via ezmlm-cgi.
+291 Indexation des archives pour l'acc&egrave;s web via ezmlm-cgi.
 292 La r&eacute;cup&eacute;ration d'archives est
 293 accessible &agrave; n'importe qui
 294 limit&eacute;e aux abonn&eacute;s
