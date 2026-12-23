@@ -223,10 +223,11 @@ void show_mailing_list_line(char *user, char* dom, time_t mytime, char *dir)
   sort_dosort();
 
   for (i = 0; (addr = sort_get_entry(i)); ++i) {
-    snprintf (testfn, sizeof(testfn), ".qmail-%s-digest-owner", addr);
     /* convert ':' in addr to '.' */
     str_replace2 (addr, ':', '.');
-
+    /* only digest lists have dir/digested; the -digest-owner link is
+    * created by ezmlm-idx for every list */
+    snprintf (testfn, sizeof(testfn), "%s/digested", addr);
     printf ("<tr>");
     qmail_button(addr, "delmailinglist", user, dom, mytime, "delete_forever");
 
